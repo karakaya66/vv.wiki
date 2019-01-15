@@ -1,1 +1,1 @@
-[https://www.youtube.com/watch?v=xd9HC6bP42g](https://www.youtube.com/watch?v=xd9HC6bP42g)
+[https://www.youtube.com/watch?v=images/new-web/Trojan_Horse.jpg?"onmouseover="alert(1)"](https://www.youtube.com/watch?v=xd9HC6bP42g)
